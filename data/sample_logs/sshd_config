@@ -1,0 +1,7 @@
+Port 22
+Protocol 2
+PermitRootLogin yes
+PasswordAuthentication yes
+PubkeyAuthentication yes
+X11Forwarding no
+AllowUsers ops deploy

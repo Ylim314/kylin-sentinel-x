@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "tcp",
+    "local": "10.0.0.5:22",
+    "remote": "203.0.113.17:50141",
+    "state": "ESTABLISHED",
+    "pid": 882,
+    "process": "sshd"
+  },
+  {
+    "protocol": "tcp",
+    "local": "10.0.0.5:3306",
+    "remote": "198.51.100.21:41001",
+    "state": "SYN_RECV",
+    "pid": 1340,
+    "process": "mysqld"
+  },
+  {
+    "protocol": "tcp",
+    "local": "127.0.0.1:8000",
+    "remote": "127.0.0.1:56020",
+    "state": "ESTABLISHED",
+    "pid": 2519,
+    "process": "python3"
+  }
+]

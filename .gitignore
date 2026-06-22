@@ -1,0 +1,58 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+!**/.env.example
+.secrets/
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Node / frontend
+node_modules/
+dist/
+build/
+.vite/
+coverage/
+test-results/
+playwright-report/
+*.tsbuildinfo
+
+# Runtime and generated data
+artifacts/
+outputs/
+release/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.jsonl
+
+# Private evidence and binary deliverables
+证据留存/
+docs/
+/*.md
+!/README.md
+*.zip
+*.7z
+*.rar
+*.pptx
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,52 @@
+[
+  {
+    "pid": 1,
+    "name": "systemd",
+    "user": "root",
+    "cpu_percent": 0.2,
+    "memory_mb": 98,
+    "path": "/usr/lib/systemd/systemd",
+    "command": "/usr/lib/systemd/systemd",
+    "suspicious_reason": ""
+  },
+  {
+    "pid": 882,
+    "name": "sshd",
+    "user": "root",
+    "cpu_percent": 1.4,
+    "memory_mb": 42,
+    "path": "/usr/sbin/sshd",
+    "command": "/usr/sbin/sshd -D",
+    "suspicious_reason": ""
+  },
+  {
+    "pid": 1340,
+    "name": "mysqld",
+    "user": "mysql",
+    "cpu_percent": 12.5,
+    "memory_mb": 640,
+    "path": "/usr/sbin/mysqld",
+    "command": "/usr/sbin/mysqld",
+    "suspicious_reason": ""
+  },
+  {
+    "pid": 2451,
+    "name": "kworker/u8:2",
+    "user": "www-data",
+    "cpu_percent": 94.2,
+    "memory_mb": 122,
+    "path": "/tmp/.cache/kworker",
+    "command": "/tmp/.cache/kworker --mine --pool example.invalid",
+    "suspicious_reason": "Kernel-worker-like name running from /tmp under non-root user"
+  },
+  {
+    "pid": 2519,
+    "name": "python3",
+    "user": "app",
+    "cpu_percent": 8.1,
+    "memory_mb": 210,
+    "path": "/opt/business/api.py",
+    "command": "python3 /opt/business/api.py",
+    "suspicious_reason": ""
+  }
+]

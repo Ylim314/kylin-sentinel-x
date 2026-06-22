@@ -1,0 +1,38 @@
+[
+  {
+    "protocol": "tcp",
+    "bind": "0.0.0.0",
+    "port": 22,
+    "service": "sshd",
+    "pid": 882,
+    "risk": "medium",
+    "reason": "SSH exposed on all interfaces"
+  },
+  {
+    "protocol": "tcp",
+    "bind": "127.0.0.1",
+    "port": 8000,
+    "service": "kylin-sentinel-api",
+    "pid": 2519,
+    "risk": "low",
+    "reason": "Local API only"
+  },
+  {
+    "protocol": "tcp",
+    "bind": "0.0.0.0",
+    "port": 3306,
+    "service": "mysqld",
+    "pid": 1340,
+    "risk": "high",
+    "reason": "Database exposed on all interfaces"
+  },
+  {
+    "protocol": "tcp",
+    "bind": "0.0.0.0",
+    "port": 6379,
+    "service": "redis",
+    "pid": 1412,
+    "risk": "high",
+    "reason": "Redis exposed on all interfaces"
+  }
+]
